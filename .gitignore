@@ -1,0 +1,19 @@
+# Virtual environments & Python cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local media files
+*.mp4
+*.mov
+*.m4v
+
+# Local uploader state (in case placed in repo)
+uploaded.json
+uploader.lock
+browser-profile/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
